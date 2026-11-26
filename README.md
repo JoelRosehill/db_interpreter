@@ -1,10 +1,19 @@
-# SQL Study Environment - Enhanced Python Database Interpreter
+<h1 align="center">SQL Study Environment</h1>
+
+<p align="center">
+  <em>An interactive database playground for learning SQL, with 20+ study features and no dependencies.</em>
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/python-3.13-3776ab?style=flat-square&labelColor=0a0a0a&logo=python&logoColor=white">
+  <img src="https://img.shields.io/badge/database-sqlite-003b57?style=flat-square&labelColor=0a0a0a&logo=sqlite&logoColor=white">
+  <img src="https://img.shields.io/badge/frontend-html%20%2F%20css%20%2F%20js-e34c26?style=flat-square&labelColor=0a0a0a">
+  <img src="https://img.shields.io/badge/dependencies-none-8a8a8a?style=flat-square&labelColor=0a0a0a">
+</p>
+
+---
 
 A comprehensive, feature-rich SQL study tool built with a Python backend and a modern HTML/CSS/JS frontend for learning database concepts, practicing SQL queries, and understanding database systems.
-
-![Python Version](https://img.shields.io/badge/Python-3.13-blue)
-![Frontend](https://img.shields.io/badge/Frontend-HTML%2FCSS%2FJS-green)
-![SQLite](https://img.shields.io/badge/Database-SQLite-orange)
 
 ## 📚 Overview
 
