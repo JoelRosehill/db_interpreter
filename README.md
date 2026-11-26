@@ -44,6 +44,10 @@ Then open `http://127.0.0.1:8000` in your browser.
 Database files are stored in `./databases/`.
 Legacy `.db` files in the project root are auto-migrated into that folder on startup.
 
+On first start, `study_database.db` is created with sample tables
+(`students`, `courses`, `enrolments`, `orders`, `order_items`) and a handful of
+rows, so there is something to query immediately.
+
 ## ✨ Core Features
 
 ### 🛠️ Functionality Upgrades

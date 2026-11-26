@@ -17,6 +17,7 @@ from .constants import (
     SAFE_PYTHON_BUILTINS,
 )
 from .explainer import explain_sql_query
+from .sample_data import ensure_sample_schema
 from .sql_utils import quote_identifier, split_sql_statements, sql_literal
 
 
@@ -55,6 +56,7 @@ class DatabaseService:
 
         self._migrate_legacy_databases()
         self._connect(self.current_db_file)
+        self._ensure_sample_data()
 
     def _migrate_legacy_databases(self):
         legacy_dbs = sorted(self.workspace_dir.glob("*.db"))
@@ -82,6 +84,14 @@ class DatabaseService:
         self.conn = sqlite3.connect(str(db_path), check_same_thread=False)
         self.cursor = self.conn.cursor()
         self.current_db_file = db_name
+
+    def _ensure_sample_data(self):
+        """Give a fresh default database something to practise on."""
+        if self.current_db_file != DEFAULT_DB_FILE:
+            return
+
+        with self._lock:
+            ensure_sample_schema(self.cursor, self.conn)
 
     def _normalize_db_name(self, name):
         if name is None:
